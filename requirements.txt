@@ -1,0 +1,19 @@
+tensorflow
+pandas
+numpy
+scikit-learn
+tensorboard
+matplotlib
+streamlit
+scikeras 
+nltk
+plotly
+ipython
+nbformat
+torch
+
+
+Steps to create kernel:
+conda create -p venv python==3.11
+ conda activate venv/   
+ pip install -r requirements.txt
